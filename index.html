@@ -154,6 +154,8 @@
   .room-item b { font-family: var(--font-display); font-size: 1.1rem; letter-spacing: 0.04em; }
   .room-item small { color: var(--muted); font-size: 0.8rem; }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111827">
 </head>
 <body>
 
@@ -2030,6 +2032,9 @@ safe-buffer/index.js:
   setNext();
   requestAnimationFrame(loop);
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 </body>
 </html>
